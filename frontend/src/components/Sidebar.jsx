@@ -36,12 +36,7 @@ const menuItems = [
     path: "/reports",
     available: true,
   },
-  {
-    name: "Settings",
-    icon: Settings,
-    path: null,
-    available: false,
-  },
+  
 ];
 
 export default function Sidebar() {

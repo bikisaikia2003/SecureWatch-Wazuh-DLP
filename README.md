@@ -103,6 +103,12 @@ wazuh-dlp-dashboard/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── screenshots/
+│   ├── dashboard.png
+│   ├── file-integrity.png
+│   ├── security-alerts.png
+│   └── reports.png
+|
 ├── .gitignore
 └── README.md
 ```
@@ -120,8 +126,8 @@ wazuh-dlp-dashboard/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd wazuh-dlp-dashboard
+git clone https://github.com/bikisaikia2003/SecureWatch-Wazuh-DLP.git
+cd SecureWatch-Wazuh-DLP
 ```
 
 ### 2. Configure the backend
@@ -235,6 +241,32 @@ These tests demonstrate detection of file activity through Wazuh FIM.
 - More detailed endpoint investigation.
 - Role-based access control.
 - Production-grade authentication and TLS configuration.
+
+Project Screenshots
+
+1. Security Dashboard
+
+Overview of endpoint monitoring, connected agents, and recent FIM findings.
+![alt text](screenshots/dashboard.png)
+
+
+2. File Integrity Monitoring
+
+Displays detected file creation, modification, and deletion events.
+
+![alt text](screenshots/File_Intgrity.png)
+
+3. Security Alerts
+
+Displays monitoring findings with severity levels and event details.
+
+![alt text](screenshots/security-alerts.png)
+
+4. Reports
+
+Provides monitoring activity summaries and CSV report export
+
+![alt text](screenshots/reports.png)
 
 ## Author
 
