@@ -1,24 +1,3 @@
-
-// import axios from "axios";
-// import https from "https";
-
-// const indexer = axios.create({
-//   baseURL: process.env.WAZUH_INDEXER_URL,
-//   httpsAgent: new https.Agent({
-//     rejectUnauthorized: false,
-//   }),
-//   auth: {
-//     username: process.env.WAZUH_INDEXER_USERNAME,
-//     password: process.env.WAZUH_INDEXER_PASSWORD,
-//   },
-//   timeout: 20000,
-// });
-
-// export async function searchIndexer(index, query) {
-//   const response = await indexer.post(`/${index}/_search`, query);
-//   return response.data.hits;
-// }
-
 //indexerService.js
 
 import "dotenv/config";

@@ -1,24 +1,35 @@
-
+//filmRoutes.js
 import express from "express";
 import { searchIndexer } from "../services/indexerService.js";
 
 const router = express.Router();
 
+
 router.get("/", async (req, res) => {
   try {
+    const { type = "all", size = 100 } = req.query;
+
+    const filters = [
+      { term: { "event.dataset": "wazuh.fim" } },
+      { term: { "wazuh.agent.id": "001" } },
+    ];
+
+    if (type === "file") {
+      filters.push({
+        term: { "event.category": "file" },
+      });
+    }
+
     const result = await searchIndexer(
       ".ds-wazuh-findings-v5-system-activity-000001",
       {
-        size: 50,
+        size: Math.min(Number(size) || 100, 500),
         sort: [{ "@timestamp": { order: "desc" } }],
         query: {
           bool: {
-            filter: [
-              { term: { "event.dataset": "wazuh.fim" } },
-              { term: { "wazuh.agent.id": "001" } }
-            ]
-          }
-        }
+            filter: filters,
+          },
+        },
       }
     );
 

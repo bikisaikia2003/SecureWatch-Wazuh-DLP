@@ -26,7 +26,7 @@ export default function FileIntegrity() {
 
   const fetchEvents = async () => {
     try {
-      const result = await getFimEvents();
+      const result = await getFimEvents("file", 100);
 
       const allEvents = result.events || [];
 

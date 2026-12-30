@@ -7,6 +7,8 @@ import {
   ShieldAlert,
   FileText,
   Settings,
+  Usb,
+  Clipboard,
 } from "lucide-react";
 
 import { NavLink } from "react-router-dom";
@@ -36,7 +38,18 @@ const menuItems = [
     path: "/reports",
     available: true,
   },
-  
+  {
+    name: "USB Monitoring",
+    icon: Usb,
+    path: "/usb-monitoring",
+    available: true,
+  },
+  {
+    name: "Clipboard Monitoring",
+    icon: Clipboard,
+    path: "/clipboard-monitoring",
+    available: true,
+  },
 ];
 
 export default function Sidebar() {
